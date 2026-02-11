@@ -6,10 +6,10 @@ import java.sql.SQLException;
 
 public class ConnectionFactory {
     
-    private static final String URL = "jdbc:mysql://localhost:3306/crud_java_01";
+    private static final String URL = "";
     
-    private static final String USER = "crud_user";
-    private static final String PASSWORD = "123456";
+    private static final String USER = "";
+    private static final String PASSWORD = "";
     
     public static Connection getConnection(){
         try{
